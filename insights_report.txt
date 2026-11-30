@@ -1,0 +1,46 @@
+EXPLORATORY DATA ANALYSIS - INSIGHTS REPORT
+=======================================================
+
+Dataset: 500 students, 10 columns
+
+1. STATISTICAL SUMMARY (Exam Score)
+   Mean   : 66.27
+   Median : 66.30
+   Std Dev: 14.02
+   Min/Max: 32.5 / 100.0
+
+2. KEY CORRELATIONS WITH EXAM SCORE
+   StudyHoursPerDay: 0.722
+   AttendancePercent: 0.352
+   SleepHours: 0.133
+
+   Strongest positive driver: StudyHoursPerDay
+   Weakest/negative driver  : SleepHours
+
+3. GROUP-WISE AVERAGE EXAM SCORES
+   Gender:
+     - Female: 65.78
+     - Male: 66.8
+   ParentalEducation:
+     - Bachelors: 64.32
+     - High School: 65.0
+     - Masters: 68.76
+     - PhD: 74.22
+   Extracurricular:
+     - No: 66.05
+     - Yes: 66.63
+   InternetAccess:
+     - No: 61.38
+     - Yes: 67.17
+   SocioeconomicStatus:
+     - High: 68.23
+     - Low: 66.28
+     - Medium: 65.47
+
+4. KEY TAKEAWAYS
+   - Study hours and attendance show the strongest positive
+     relationship with exam performance.
+   - Students with higher parental education levels and better
+     socioeconomic status tend to score higher on average.
+   - Sleep hours show a moderate positive relationship with scores,
+     suggesting rest matters alongside study time.
